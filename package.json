@@ -1,0 +1,39 @@
+{
+  "name": "veristack-synthetic-test-documents-api-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic test document API examples: generate fictional, watermarked test IDs for KYC QA with the Veristack API",
+  "keywords": [
+    "synthetic-data",
+    "test-data",
+    "synthetic-documents",
+    "kyc-testing",
+    "qa",
+    "identity-verification",
+    "veristack",
+    "javascript",
+    "nodejs",
+    "api-client"
+  ],
+  "homepage": "https://veristack.id/apis/synthetic-document-generation",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veristack-ai/synthetic-test-documents-api-javascript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/veristack-ai/synthetic-test-documents-api-javascript/issues"
+  },
+  "license": "MIT",
+  "author": "Veristack (https://veristack.id)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "browse": "node examples/browse.js",
+    "template": "node examples/template.js",
+    "generate": "node examples/generate.js",
+    "saved": "node examples/saved.js",
+    "web": "node web/server.js"
+  }
+}
