@@ -1,4 +1,4 @@
-# Synthetic test document API examples for Node.js: generate test ID documents for KYC QA
+# Synthetic test ID document API for Node.js: generate fake IDs and passports for KYC testing
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Node.js 20+](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)
@@ -8,7 +8,9 @@
 
 **New to Veristack?** [Sign in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account) and your API key and free starting balance are ready in your account.
 
-Runnable Node.js examples and a browser demo for the [Veristack synthetic document generation API](https://veristack.id/apis/synthetic-document-generation?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=intro). Generate clearly fictional, watermarked test documents (passports, ID cards, driver's licenses and more) from templates, so you can build and QA identity verification flows without real personal data. No dependencies, Node.js 20+.
+Zero-dependency Node.js 20+ client and runnable ES module examples for the [Veristack synthetic document generation API](https://veristack.id/apis/synthetic-document-generation?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=intro), built on the global `fetch`. Browse templates, call `generate()` for a clearly fictional, watermarked preview, poll it with `waitForJob()` and `finalize()` the file you want. Use it to feed passports, ID cards and driver's licenses into your identity verification flows and test suites without real personal data. A local browser demo is included.
+
+Looking for the Python version? See [synthetic-test-documents-api-python](https://github.com/veristack-ai/synthetic-test-documents-api-python).
 
 **[Get an API key](https://veristack.id/get-api-key?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=quicklinks)** |
 **[API reference](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=quicklinks#synthetic)** |
