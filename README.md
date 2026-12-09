@@ -6,6 +6,8 @@
 
 Runnable Node.js examples and a browser demo for the [Veristack synthetic document generation API](https://veristack.id/apis/synthetic-document-generation?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=intro). Generate clearly fictional, watermarked test documents (passports, ID cards, driver's licenses and more) from templates, so you can build and QA identity verification flows without real personal data. No dependencies, Node.js 20+.
 
+**[Get a free API key with GitHub →](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account)**
+
 **[Get an API key](https://veristack.id/get-api-key?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=quicklinks)** |
 **[API reference](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=quicklinks#synthetic)** |
 **[Try it in the browser](https://veristack.id/playground?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=quicklinks)** |
@@ -25,6 +27,8 @@ Runnable Node.js examples and a browser demo for the [Veristack synthetic docume
 | `GET` / `DELETE /synthetic/saved[/{id}[/image]]` | Your saved documents | free | `listSaved()`, `getSaved()`, `savedImage()`, `deleteSaved()` |
 
 ## Setup
+
+[Sign in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account) to get a free API key and starting balance, then put the key in `.env`.
 
 ```bash
 cp .env.example .env     # set VERISTACK_API_KEY
