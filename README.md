@@ -116,8 +116,12 @@ if (done.status === "done") {
 
 - [Face recognition (JavaScript)](https://github.com/veristack-ai/face-recognition-api-javascript)
 - [Face recognition (Python)](https://github.com/veristack-ai/face-recognition-api-python)
+- [Face liveness (JavaScript)](https://github.com/veristack-ai/face-liveness-api-javascript)
+- [Face liveness (Python)](https://github.com/veristack-ai/face-liveness-api-python)
 - [ID document verification (JavaScript)](https://github.com/veristack-ai/id-document-verification-api-javascript)
 - [ID document verification (Python)](https://github.com/veristack-ai/id-document-verification-api-python)
+- [Document liveness (JavaScript)](https://github.com/veristack-ai/document-liveness-api-javascript)
+- [Document liveness (Python)](https://github.com/veristack-ai/document-liveness-api-python)
 - [Synthetic test documents (Python)](https://github.com/veristack-ai/synthetic-test-documents-api-python)
 
 ## About Veristack
