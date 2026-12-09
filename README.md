@@ -1,6 +1,8 @@
 # Synthetic test document API examples for Node.js: generate test ID documents for KYC QA
 
-[![Get a free API key with GitHub](https://img.shields.io/badge/Get%20a%20free%20API%20key-Continue%20with%20GitHub-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account)
+[![Sign in with GitHub to get a free API key](https://img.shields.io/badge/Free%20API%20key-Sign%20in%20with%20GitHub%20%E2%86%92-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account)
+
+**[Click here to sign in with GitHub and get your free API key →](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account)**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Node.js 20+](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)
