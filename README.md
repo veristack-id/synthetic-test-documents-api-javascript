@@ -1,12 +1,12 @@
 # Synthetic test document API examples for Node.js: generate test ID documents for KYC QA
 
+[![Get a free API key with GitHub](https://img.shields.io/badge/Get%20a%20free%20API%20key-Continue%20with%20GitHub-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Node.js 20+](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)
 [![API docs](https://img.shields.io/badge/docs-veristack.id-155737)](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=badge#synthetic)
 
 Runnable Node.js examples and a browser demo for the [Veristack synthetic document generation API](https://veristack.id/apis/synthetic-document-generation?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=intro). Generate clearly fictional, watermarked test documents (passports, ID cards, driver's licenses and more) from templates, so you can build and QA identity verification flows without real personal data. No dependencies, Node.js 20+.
-
-**[Get a free API key with GitHub →](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account)**
 
 **[Get an API key](https://veristack.id/get-api-key?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=quicklinks)** |
 **[API reference](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-javascript&utm_content=quicklinks#synthetic)** |
@@ -28,7 +28,7 @@ Runnable Node.js examples and a browser demo for the [Veristack synthetic docume
 
 ## Setup
 
-[Sign in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-synth-js&next=/account) to get a free API key and starting balance, then put the key in `.env`.
+Create a free account to get your API key and starting balance, then set it in `.env`.
 
 ```bash
 cp .env.example .env     # set VERISTACK_API_KEY
