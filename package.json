@@ -18,10 +18,10 @@
   "homepage": "https://veristack.id/apis/synthetic-document-generation",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/veristack-ai/synthetic-test-documents-api-javascript.git"
+    "url": "git+https://github.com/veristack-id/synthetic-test-documents-api-javascript.git"
   },
   "bugs": {
-    "url": "https://github.com/veristack-ai/synthetic-test-documents-api-javascript/issues"
+    "url": "https://github.com/veristack-id/synthetic-test-documents-api-javascript/issues"
   },
   "license": "MIT",
   "author": "Veristack (https://veristack.id)",
